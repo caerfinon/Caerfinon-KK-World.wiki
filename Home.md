@@ -1,0 +1,5 @@
+# Welcome to the Caerfinon-KK-World wiki!
+
+* **Installation**
+* **Barracks, and Business, and Research, Oh My!**
+
