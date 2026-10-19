@@ -20,13 +20,13 @@ If you have these mods installed already, you can remove them, or delete them fr
 - **KramaxAutoPilot** - A decent Autopilot mod that can have established Flightplans to various runways. Supported with a patch to populate all base flightplans. (See below to remove stock flightplans)
 - **GAPFAS** - A contract pack for providing missions to the various bases provided by Caerfinon-KK-World. Supported with a patch to provide all base locations to GAPFAS 
 - **Contract Configurator** - required for GAPFAS
-- **Watpoint Manager** - required for GAPFAS
+- **Waypoint Manager** - required for GAPFAS
 
 ## Conflicting Mods
 - **Kerbin Side Remastered Gap Extras** - Statics reused in Caerfinon-KK-World already
 - **Panocean Canal** - Statics reused in Caerfinon-KK-World already
 - **The Outpost** - Statics reused in Caerfinon-KK-World already. Sound Cube commented out.
-- **Kerbin Side Remastered GAP** - Not recomended if you left the Kerbin Side Remastered bases installed. Better yet would be to use the GAPFAS template to add the Kerbin Side Remastered bases to GAPFAS  
+- **Kerbin Side Remastered GAP** - Not recommended if you left the Kerbin Side Remastered bases installed. Better yet would be to use the GAPFAS template to add the Kerbin Side Remastered bases to GAPFAS  
     
 
 ## Install Main Folder
