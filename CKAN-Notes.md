@@ -1,6 +1,6 @@
 If you use CKAN to install your mods, and you follow the installation procedures Documented in this Wiki, CKAN is going to start complaining on the mods you have made alterations to. 
 
-If you followed the recommendation to remove the Kerbinside Remastered Example Bases folder CKAN is going to want you to reinstall it. In order to stop CKAN from adding all those bases bake, you will need to create a CKAN Label 
+If you followed the recommendation to remove the Kerbinside Remastered Example Bases folder CKAN is going to want you to reinstall it. In order to stop CKAN from adding all those bases back, you will need to create a CKAN Label 
 
 <img width="487" height="611" alt="image" src="https://github.com/user-attachments/assets/6e6f553f-1918-47ba-ac46-cc2e2d4efdcb" />
 
