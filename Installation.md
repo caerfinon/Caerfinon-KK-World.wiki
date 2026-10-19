@@ -40,13 +40,13 @@ It removes the default flightplans so that only ones from the **Caerfinon-KK-Wor
 If you do not use this, the new patch will still load the flightplans but you will also have all the default flightplans that may or may not be present on your world. 
 Use only if you have Kramax Auto Pilot installed. Copy the **KramaxAutoPilot** folder into your GameData folder. It will overwrite the flightplan files.
 
-## NAVUtilities Updated
+### NAVUtilities Updated
 The folder **NavInstruments** contains only modified files for runways.
 It removes the default runways so that only ones from the **Caerfinon-KK-World** patches will be loaded.
 If you do not use this, the new patch will still load the runways but you will also have all the default runways that may or may not be present on your world.
 Use only if you have NAVUtilities Updated installed. Copy the **NavInstruments** folder into your GameData folder. It will overwrite the runway files.
 
-## KerbinSide Remastered
+### KerbinSide Remastered
 There is an issue with the static supplied by the mod that affects the windsock that is deployed at all Airstrips.
 With no changes, the windsock appears as a completely grey object. In order to allow the windsock to be correctly coloured you will need to delete the file **windsock.dds** from the directory **GameData/KerbinsideRemastered/Statics/** which allows **windsock.tga** to load the correct textures.
  
