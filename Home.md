@@ -1,6 +1,7 @@
 # Welcome to the Caerfinon-KK-World wiki!
 
 * [**Installation**](https://github.com/caerfinon/Caerfinon-KK-World/wiki/Installation)
+* [Kerbal Construct Settings](https://github.com/caerfinon/Caerfinon-KK-World/wiki/Kerbal-Construct-Settings)
 * [**Barracks, and Business, and Research, Oh My!**](https://github.com/caerfinon/Caerfinon-KK-World/wiki/Barracks,-and-Business,-and-Research,-Oh-My!)
 * [**CKAN Notes**](https://github.com/caerfinon/Caerfinon-KK-World/wiki/CKAN-Notes)
 
