@@ -1,4 +1,4 @@
-# Kerbal Construct Settings
+# Kerbal Konstruct Settings
 
 There is no right way to play a career game with Kerbal Konstructs. You can have all bases open or you can opt to open bases and facilities as you go. It is after all, your game. 
 
